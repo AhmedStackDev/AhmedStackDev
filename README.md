@@ -1,8 +1,14 @@
 # 👋 AhmedStack
 
-🚀 Odoo Integration Specialist | Fullstack Developer
+🚀 **Odoo Integration Specialist | Fullstack Developer**
+
+---
+
+## ⚡ What I Do
 
 I build smart systems and integrations that help businesses grow.
+
+---
 
 ## 💼 What I Do
 
@@ -11,11 +17,16 @@ I build smart systems and integrations that help businesses grow.
 * 3CX Call Systems
 * Backend (Laravel)
 
-## 📌 Project
+---
 
-3CX + Odoo Smart Call Integration
-→ Turn calls into CRM leads
+## 📌 Featured Project
+
+### 3CX + Odoo Smart Call Integration
+
+→ Turn phone calls into CRM leads in real-time
+
+---
 
 ## 📩 Contact
 
-GitHub: https://github.com/AhmedStackDev
+* GitHub: https://github.com/AhmedStackDev
