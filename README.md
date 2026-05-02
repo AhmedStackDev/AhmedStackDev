@@ -1,32 +1,56 @@
-# 👋 AhmedStack
+# 👋 Hi, I'm Ahmed Reda
 
-🚀 **Odoo Integration Specialist | Fullstack Developer**
+🚀 **Odoo Developer | ERP Integration Specialist | Backend Developer**
 
 ---
 
-## ⚡ What I Do
+## ⚡ About Me
 
-I build smart systems and integrations that help businesses grow.
+I specialize in building smart business systems using **Odoo ERP** and backend technologies.
+Focused on creating automation, integrations, and scalable solutions that help companies increase efficiency and revenue.
 
 ---
 
 ## 💼 What I Do
 
-* Odoo ERP Development
-* API Integrations
-* 3CX Call Systems
-* Backend (Laravel)
+* 🔧 Odoo ERP Development & Custom Modules
+* 🔌 API Integrations (3rd Party Systems)
+* 📞 3CX Call System Integration
+* ⚙️ Backend Development (Python / Laravel)
 
 ---
 
 ## 📌 Featured Project
 
-### 3CX + Odoo Smart Call Integration
+### 📞 Odoo + 3CX Smart Call Intelligence
 
-→ Turn phone calls into CRM leads in real-time
+Turn phone calls into CRM leads automatically in real-time.
+
+* Auto Lead Creation from calls
+* Call Logging & Tracking
+* Smart Sales Workflow Automation
+
+🔗 https://github.com/AhmedStackDev/callflow-3cx-odoo-ai
+
+---
+
+## 📜 Certifications
+
+* 🏆 Python (Basic) – HackerRank
+  ✔ Verified Certificate
+  🔗 https://www.hackerrank.com/certificates/26a0af6b41d8
 
 ---
 
 ## 📩 Contact
 
-* GitHub: https://github.com/AhmedStackDev
+* 💻 GitHub: https://github.com/AhmedStackDev
+* 📧 Email: [Ahmed.Stack.Dev@gmail.com](mailto:Ahmed.Stack.Dev@gmail.com)
+
+---
+
+## 🚀 Goals
+
+* Become a professional Odoo Developer
+* Build real-world ERP systems
+* Work on scalable SaaS products
